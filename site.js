@@ -42,16 +42,6 @@ if (moreButton && moreMenu) {
   });
 }
 
-// Build a QR pointing to the home page after deployment, never to a local file.
-document.querySelectorAll('.site-qr').forEach((image) => {
-  const status = image.parentElement.querySelector('.qr-status');
-  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
-    const homeUrl = new URL('index.html', window.location.href).href;
-    image.src = `https://api.qrserver.com/v1/create-qr-code/?size=180x180&margin=8&data=${encodeURIComponent(homeUrl)}`;
-    image.hidden = false;
-    status.textContent = 'Scan to open the chapter website.';
-  }
-});
 
 // Let visitors quickly find an event in the archive.
 const eventSearch = document.querySelector('#event-search');
