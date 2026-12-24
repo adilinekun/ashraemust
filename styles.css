@@ -205,11 +205,6 @@ figcaption{margin-top:10px;font-size:.94rem;color:var(--muted)}
 .site-footer{background:#091f37;color:#b9cad8;padding-block:40px;font-size:.98rem}
 .site-footer > .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px}
 .site-footer > .wrap strong{color:var(--white)}
-.footer-qr{display:flex;align-items:center;gap:16px;flex-basis:100%;padding:22px;border:1px solid rgb(255 255 255 / 14%);border-radius:10px;background:var(--navy)}
-.footer-qr img{width:120px;height:120px;padding:7px;border-radius:6px;background:var(--white)}
-.footer-qr img[hidden]{display:none!important}
-.footer-qr strong{font-size:1.04rem}
-.footer-qr p{margin:4px 0 0;color:#b9cad8;font-size:.92rem}
 
 @media (max-width:900px){
   .js .menu-button{display:block}
